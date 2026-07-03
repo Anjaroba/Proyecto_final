@@ -1,0 +1,58 @@
+[
+    {
+        "id": 1,
+        "nombre": "Leche Entera 1L",
+        "categoria": "Lácteos",
+        "precio": 3.5,
+        "fecha_creacion": "2026-07-02 08:00:00"
+    },
+    {
+        "id": 2,
+        "nombre": "Pan Integral 700g",
+        "categoria": "Panadería",
+        "precio": 2.8,
+        "fecha_creacion": "2026-07-02 08:05:00"
+    },
+    {
+        "id": 3,
+        "nombre": "Huevos de Campo Docena",
+        "categoria": "Proteínas",
+        "precio": 4.2,
+        "fecha_creacion": "2026-07-02 08:10:00"
+    },
+    {
+        "id": 4,
+        "nombre": "Queso Fresco 300g",
+        "categoria": "Lácteos",
+        "precio": 5.4,
+        "fecha_creacion": "2026-07-02 08:15:00"
+    },
+    {
+        "id": 5,
+        "nombre": "Manzanas Gala 1kg",
+        "categoria": "Frutas",
+        "precio": 4.1,
+        "fecha_creacion": "2026-07-02 08:20:00"
+    },
+    {
+        "id": 6,
+        "nombre": "Tomates Cherry 250g",
+        "categoria": "Verduras",
+        "precio": 3.2,
+        "fecha_creacion": "2026-07-02 08:25:00"
+    },
+    {
+        "id": 7,
+        "nombre": "Arroz Integral 1kg",
+        "categoria": "Granos",
+        "precio": 2.9,
+        "fecha_creacion": "2026-07-02 08:30:00"
+    },
+    {
+        "id": 8,
+        "nombre": "Aceite de Girasol 900ml",
+        "categoria": "Aceites",
+        "precio": 7.45,
+        "fecha_creacion": "2026-07-02 08:35:00"
+    }
+]
